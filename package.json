@@ -59,9 +59,9 @@
     "typescript-eslint": "8.74.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@commitlint/types": "21.2.3",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/types": "21.3.0",
     "eslint": "10.16.0",
     "husky": "9.1.7",
     "scratch-semantic-release-config": "4.0.2",
