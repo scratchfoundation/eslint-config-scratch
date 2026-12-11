@@ -44,7 +44,7 @@
     "@eslint/js": "10.0.1",
     "@eslint/markdown": "9.0.0",
     "@stylistic/eslint-plugin": "6.1.0",
-    "@trivago/prettier-plugin-sort-imports": "6.0.3",
+    "@trivago/prettier-plugin-sort-imports": "6.1.0",
     "eslint-config-prettier": "10.1.9",
     "eslint-plugin-formatjs": "8.5.0",
     "eslint-plugin-html": "8.2.1",
