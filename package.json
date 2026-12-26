@@ -43,7 +43,7 @@
     "@eslint/compat": "2.1.1",
     "@eslint/js": "10.0.1",
     "@eslint/markdown": "9.1.0",
-    "@stylistic/eslint-plugin": "6.1.0",
+    "@stylistic/eslint-plugin": "6.1.1",
     "@trivago/prettier-plugin-sort-imports": "6.1.2",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-formatjs": "8.6.1",
